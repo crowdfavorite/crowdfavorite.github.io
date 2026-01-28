@@ -1,0 +1,51 @@
+# Site settings
+title: Crowd Favorite Development Standards
+description: Development standards and best practices for the Crowd Favorite team
+url: "https://crowdfavorite.github.io"
+baseurl: "" # Empty for user organization site
+
+# Theme
+remote_theme: just-the-docs/just-the-docs
+
+# Build settings
+# Built for Jekyll 3.10.0 (GitHub Pages compatibility)
+# Using github-pages gem ensures all plugins and versions match GitHub Pages environment
+markdown: kramdown
+
+# Plugins (GitHub Pages compatible only)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-remote-theme
+
+# Just the Docs configuration
+search_enabled: true
+heading_anchors: true
+
+# Aux links (optional)
+aux_links:
+  "GitHub": "https://github.com/crowdfavorite"
+
+# Footer content
+footer_content: "Copyright &copy; 2025 Crowd Favorite. All rights reserved."
+
+# Markdown settings
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts/
+  - archive/
+  - dev/
+  - .gitignore
+  - vendor/
+  - node_modules/
